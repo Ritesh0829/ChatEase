@@ -6,8 +6,7 @@ import { useState, useContext } from 'react';
 import {v1 as uuidv1} from "uuid";
 import AuthProvider, { AuthContext } from './AuthProvider';
 import ProtectedRoute from './ProtectedRoute';
-import SignIn from './SignIn';
-import SignUp from './SignUp';
+import UnifiedAuth from './UnifiedAuth';
 
 function MainApp() {
   const [prompt, setPrompt] = useState("");
@@ -31,20 +30,9 @@ function MainApp() {
   const toggleTheme = () => setTheme(theme === 'dark' ? 'light' : 'dark');
 
   const { user, setUser, signOut } = useContext(AuthContext);
-  const [showSignUp, setShowSignUp] = useState(false);
 
   if (!user) {
-    return showSignUp ? (
-      <SignUp 
-        onSignUp={() => setShowSignUp(false)} 
-        onSwitchToSignIn={() => setShowSignUp(false)}
-      />
-    ) : (
-      <SignIn 
-        onSignIn={setUser} 
-        onSwitchToSignUp={() => setShowSignUp(true)}
-      />
-    );
+    return <UnifiedAuth onSignIn={setUser} />;
   }
 
   return (

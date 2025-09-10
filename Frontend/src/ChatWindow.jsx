@@ -63,7 +63,7 @@ function ChatWindow({ theme, toggleTheme, signOut }) {
     return (
         <div className="chatWindow">
             <div className="navbar">
-                <span>BoSS_AI_GPT<i className="fa-solid fa-chevron-down"></i></span>
+                <span>ChatEase<i className="fa-solid fa-chevron-down"></i></span>
                 <div style={{display: 'flex', alignItems: 'center', gap: '0.2rem'}}>
                     <button className="theme-toggle" style={{position: 'static', top: 'unset', left: 'unset', right: 'unset', background: 'none', boxShadow: 'none', fontSize: '1.3rem', padding: '6px 10px'}} onClick={toggleTheme}>
                         {theme === 'dark' ? '🌞' : '🌙'}
@@ -98,7 +98,7 @@ function ChatWindow({ theme, toggleTheme, signOut }) {
                     <div id="submit" onClick={getReply}><i className="fa-solid fa-paper-plane"></i></div>
                 </div>
                 <p className="info">
-                    SigmaGPT can make mistakes. Check important info. See Cookie Preferences.
+                    ChatEase can make mistakes. Check important info. See Cookie Preferences.
                 </p>
             </div>
         </div>

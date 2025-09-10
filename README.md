@@ -90,20 +90,20 @@ ChatEase/
 │   │   ├── components/
 │   │   │   ├── App.jsx          # Main application component
 │   │   │   ├── AuthProvider.jsx # Authentication context
-│   │   │   ├── SignIn.jsx       # Login component
-│   │   │   ├── SignUp.jsx       # Registration component
+│   │   │   ├── UnifiedAuth.jsx  # Unified login/signup component
 │   │   │   ├── ProtectedRoute.jsx # Route protection
 │   │   │   ├── Sidebar.jsx      # Chat history sidebar
 │   │   │   ├── ChatWindow.jsx   # Main chat interface
 │   │   │   ├── Chat.jsx         # Chat messages display
+│   │   │   ├── Documentation.jsx # Project documentation & presentation
 │   │   │   └── MyContext.jsx    # Global state context
 │   │   ├── styles/
 │   │   │   ├── App.css          # Main application styles
-│   │   │   ├── Auth.css         # Authentication styles
+│   │   │   ├── UnifiedAuth.css  # Authentication styles
 │   │   │   ├── Chat.css         # Chat component styles
 │   │   │   ├── ChatWindow.css   # Chat window styles
 │   │   │   ├── Sidebar.css      # Sidebar styles
-│   │   │   └── index.css        # Global styles
+│   │   │   └── Documentation.css # Documentation & presentation styles
 │   │   └── main.jsx             # React entry point
 │   ├── public/
 │   ├── package.json             # Frontend dependencies

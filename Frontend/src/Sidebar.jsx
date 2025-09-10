@@ -14,7 +14,6 @@ function Sidebar() {
             });
             const res = await response.json();
             const filteredData = res.map(thread => ({threadId: thread.threadId, title: thread.title}));
-            //console.log(filteredData);
             setAllThreads(filteredData);
         } catch(err) {
             console.log(err);
@@ -76,9 +75,32 @@ function Sidebar() {
 
     return (
         <section className="sidebar">
-            <button onClick={createNewChat}>
-                <img src="src/assets/blacklogo.png" alt="gpt logo" className="logo"></img>
-                <span><i className="fa-solid fa-pen-to-square"></i></span>
+            <button className="new-chat" onClick={createNewChat}>
+                <span className="logo">🤖</span>
+                <svg className="snake-border" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="snakeGradient" x1="0" y1="0" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stopColor="#4f9dff">
+                                <animate attributeName="stop-color" values="#4f9dff;#8f6fff;#35d1ff;#4f9dff" dur="8s" repeatCount="indefinite" />
+                            </stop>
+                            <stop offset="50%" stopColor="#8f6fff">
+                                <animate attributeName="stop-color" values="#8f6fff;#35d1ff;#4f9dff;#8f6fff" dur="8s" repeatCount="indefinite" />
+                            </stop>
+                            <stop offset="100%" stopColor="#35d1ff">
+                                <animate attributeName="stop-color" values="#35d1ff;#4f9dff;#8f6fff;#35d1ff" dur="8s" repeatCount="indefinite" />
+                            </stop>
+                        </linearGradient>
+                        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feGaussianBlur stdDeviation="2.5" result="coloredBlur" />
+                            <feMerge>
+                                <feMergeNode in="coloredBlur" />
+                                <feMergeNode in="SourceGraphic" />
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    {/* Stroke uses animated gradient; filter adds subtle glow */}
+                    <rect x="0.5" y="0.5" width="99" height="39" rx="8" ry="8" className="snake-path" stroke="url(#snakeGradient)" filter="url(#glow)" />
+                </svg>
             </button>
 
 
@@ -102,7 +124,7 @@ function Sidebar() {
             </ul>
  
             <div className="sign">
-                <p>By BoSS &hearts;</p>
+                <p>By ChatEase &hearts;</p>
             </div>
         </section>
     )
