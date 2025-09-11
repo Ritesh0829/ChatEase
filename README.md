@@ -43,6 +43,12 @@ Experience the power of AI-driven conversations with ChatEase! This application 
 - **User Profile Dropdown** - Access settings and logout from user icon
 - **Loading Indicators** - Visual feedback during API calls
 
+## 🖥️ UI/UX Highlights
+- **Mobile-Optimized Sidebar**: Hamburger menu (☰) for easy sidebar control on mobile
+- **Centered Navbar Title**: "ChatEase" title is centered at the top on mobile
+- **User Icon & Theme Toggle**: User icon and theme toggle button are always accessible at the top right, with improved spacing and alignment for both desktop and mobile
+- **Consistent Spacing**: Input and output areas have improved spacing for readability
+
 ## 🛠️ Tech Stack
 
 ### Backend
