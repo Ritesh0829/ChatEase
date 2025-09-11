@@ -16,10 +16,11 @@ Experience the power of AI-driven conversations with ChatEase! This application 
 - 💻 **Responsive Design** - Works perfectly on desktop and mobile
 - 🔐 **Secure Authentication** - Sign up/login with encrypted passwords
 - 🎨 **Theme Toggle** - Switch between beautiful dark and light modes
-- 💬 **Real-time Chat** - Instant AI responses powered by OpenAI
+- 📎 **File and Voice Attachments** - Upload files and record voice messages directly in the chat
+- � **Real-time Chat** - Instant AI responses powered by OpenAI
 - 📚 **Chat History** - All your conversations saved and organized
 - 👤 **User Profile** - Personalized experience with user management
-
+ 
 ## ✨ Features
 
 ### 🔐 Authentication System
@@ -33,6 +34,7 @@ Experience the power of AI-driven conversations with ChatEase! This application 
 ### 💬 Chat Features
 - **Real-time AI Chat** - Powered by OpenAI GPT models
 - **Chat History** - User-specific conversation threads
+- **File and Voice Attachments** - Ability to upload various file types and record voice messages
 - **Thread Management** - Create and manage multiple chat sessions
 - **Message Persistence** - All conversations saved to database
 
@@ -145,6 +147,9 @@ ChatEase/
    MONGODB_URI=mongodb://localhost:27017/chatease
    OPENAI_API_KEY=your_openai_api_key_here
    JWT_SECRET=your_jwt_secret_here
+   ```
+   ```env
+   PORT=8080
    ```
 
 4. **Frontend Setup**
