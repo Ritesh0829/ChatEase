@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './UnifiedAuth.css';
-import Documentation from './Documentation';
+
 
 export default function UnifiedAuth({ onSignIn }) {
   const [isSignUp, setIsSignUp] = useState(false);

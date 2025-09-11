@@ -76,77 +76,6 @@ export default function Documentation({ onClose }) {
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            line-height: 1.2;
-        }
-        
-        .header .subtitle {
-            font-size: 20px;
-            font-weight: 500;
-            color: #64748b;
-            letter-spacing: 0.2px;
-            margin-top: 8px;
-            line-height: 1.4;
-        }
-        
-        .section {
-            margin-bottom: 50px;
-            page-break-inside: avoid;
-            padding: 30px;
-            background: rgba(255, 255, 255, 0.8);
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            backdrop-filter: blur(5px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-        
-        .section h2 {
-            color: #334155;
-            font-size: 34px;
-            font-weight: 800;
-            margin-bottom: 35px;
-            padding: 25px 0 25px 60px;
-            border-bottom: 2px solid #e2e8f0;
-            display: flex;
-            align-items: center;
-            position: relative;
-            letter-spacing: -0.8px;
-        }
-        
-        .section h2::after {
-            content: '';
-            position: absolute;
-            top: 50%;
-            left: 0;
-            transform: translateY(-50%);
-            width: 3px;
-            height: 40px;
-            background: linear-gradient(180deg, #3b82f6 0%, #1e40af 100%);
-            border-radius: 2px;
-            opacity: 0.8;
-        }
-        
-        .feature-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 25px;
-            margin: 30px 0;
-        }
-        
-        .feature-item {
-            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(248,250,252,0.95) 100%);
-            padding: 25px;
-            border-radius: 12px;
-            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(226, 232, 240, 0.6);
-            color: #334155;
-            cursor: pointer;
-        }
-        
-        .feature-item::after {
-            content: '';
-            position: absolute;
             top: 25px;
             bottom: 25px;
             left: 0;
@@ -168,91 +97,35 @@ export default function Documentation({ onClose }) {
             transform: scaleY(1);
         }
         
-        .feature-item strong {
-            display: block;
-            font-weight: 600;
-            margin-bottom: 8px;
-            color: #1e293b;
-            transition: all 0.3s ease;
-        }
-        
-        .feature-item:hover strong {
-            color: #1e40af;
-            transform: translateX(5px);
-        }
-        
-        .tech-stack {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-            gap: 30px;
-            margin: 40px 0;
-        }
-        
-        .tech-card {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 35px;
-            border-radius: 16px;
-            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .tech-card:hover {
-            transform: translateY(-8px) scale(1.02);
-            box-shadow: 0 25px 50px rgba(102, 126, 234, 0.3);
-        }
-        
-        .tech-card h4 {
-            font-size: 22px;
-            font-weight: 700;
-            margin-bottom: 25px;
-            border-bottom: 2px solid rgba(255,255,255,0.2);
-            padding-bottom: 15px;
-        }
-        
-        .tech-card ul {
-            list-style: none;
-        }
-        
-        .tech-card li {
-            padding: 8px 0;
-            position: relative;
-            padding-left: 25px;
-            font-size: 15px;
-            line-height: 1.6;
-        }
-        
-        .tech-card li:before {
-            content: '▶';
-            position: absolute;
-            left: 0;
-            color: #ffd700;
-            font-size: 12px;
-            top: 10px;
-        }
-        
-        .architecture {
-            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
-            color: #ecf0f1;
-            padding: 35px;
-            border-radius: 16px;
-            font-family: 'Fira Code', 'Courier New', monospace;
-            font-size: 14px;
-            overflow-x: auto;
-            margin: 30px 0;
-            white-space: pre;
-            box-shadow: 0 15px 40px rgba(44, 62, 80, 0.2);
-            border: 1px solid #34495e;
-        }
+                                <div className="doc-section">
+                                    <h2>🏗️ System Architecture</h2>
+                                    <div className="architecture-diagram">
+                                        <div className="architecture-code">
+                                            <pre>{`ChatEase/
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* System Architecture */}
+                        <div className="doc-section">
+                            <h2>🏗️ System Architecture</h2>
+                            <div className="architecture-diagram">
+                                <div className="architecture-code">
+                                    <pre>{`ChatEase/
         
         .metrics-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 25px;
             margin: 40px 0;
+                                </div>
+                            </div>
+                        </div>
         }
+                                        </div>
+                                    </div>
+                                </div>
         
         .metric-card {
             background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
@@ -267,50 +140,70 @@ export default function Documentation({ onClose }) {
         .metric-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 20px 50px rgba(40, 167, 69, 0.3);
-        }
-        
-        .metric-card .number {
-            font-size: 36px;
-            font-weight: 800;
-            margin-bottom: 10px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
-        }
-        
-        .metric-card .label {
-            font-size: 14px;
-            opacity: 0.9;
-            font-weight: 500;
-            letter-spacing: 0.5px;
-        }
-        
-        .skills-section {
-            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
-            padding: 40px;
-            border-radius: 16px;
-            margin: 40px 0;
-            border: 1px solid #ffcc02;
-        }
-        
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
-            margin-top: 30px;
-        }
-        
-        .skill-card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 10px 30px rgba(255, 152, 0, 0.1);
-            border-top: 5px solid #ff9800;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        
-        .skill-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px rgba(255, 152, 0, 0.2);
-        }
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Key Features */}
+                        <div className="doc-section">
+                            <h2>✨ Key Features</h2>
+                            <div className="features-grid">
+                                <div className="feature-card"><div className="feature-icon">🤖</div><h3>Advanced AI Integration</h3><p>Real-time conversations using OpenAI GPT models with streaming responses and context-aware interactions.</p></div>
+                                <div className="feature-card"><div className="feature-icon">🔐</div><h3>Enterprise Security</h3><p>JWT-based authentication with bcrypt password hashing and secure session management.</p></div>
+                                <div className="feature-card"><div className="feature-icon">💬</div><h3>Smart Thread Management</h3><p>Thread-based conversation organization with persistent chat history and intuitive management.</p></div>
+                                <div className="feature-card"><div className="feature-icon">🎨</div><h3>Modern User Interface</h3><p>ChatGPT-inspired responsive design with smooth animations and mobile optimization.</p></div>
+                            </div>
+                        </div>
+
+                        {/* Troubleshooting */}
+                        <div className="doc-section">
+                            <h2>🛠️ Troubleshooting</h2>
+                            <ul>
+                                <li><strong>Login Issues:</strong> Ensure your credentials are correct and your account is verified.</li>
+                                <li><strong>AI Not Responding:</strong> Check your internet connection and OpenAI API key configuration.</li>
+                                <li><strong>PDF Download Fails:</strong> Allow pop-ups in your browser and try again.</li>
+                                <li><strong>Mobile UI Problems:</strong> Clear cache or update your browser for best experience.</li>
+                            </ul>
+                        </div>
+
+                        {/* Technical Achievements */}
+                        <div className="doc-section">
+                            <h2>🏆 Technical Achievements</h2>
+                            <div className="achievements-grid">
+                                <div className="achievement-item"><div className="achievement-icon">⚡</div><h3>Real-time Communication</h3><p>Streaming AI responses with sub-2 second latency for seamless user experience.</p></div>
+                                <div className="achievement-item"><div className="achievement-icon">🚀</div><h3>Scalable Architecture</h3><p>Modular MERN stack design supporting horizontal scaling and optimized performance.</p></div>
+                                <div className="achievement-item"><div className="achievement-icon">🔒</div><h3>Security Standards</h3><p>Industry-standard authentication with comprehensive security measures and data protection.</p></div>
+                                <div className="achievement-item"><div className="achievement-icon">📱</div><h3>Cross-platform Support</h3><p>Fully responsive design delivering consistent experience across all device types.</p></div>
+                            </div>
+                        </div>
+
+                        {/* Resources & Related Links */}
+                        <div className="doc-section">
+                            <h2>🔗 Resources & Related Links</h2>
+                            <ul>
+                                <li><a href="https://platform.openai.com/docs" target="_blank" rel="noopener noreferrer">OpenAI API Documentation</a></li>
+                                <li><a href="https://react.dev/" target="_blank" rel="noopener noreferrer">React Official Docs</a></li>
+                                <li><a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer">Express.js Guide</a></li>
+                                <li><a href="https://www.mongodb.com/docs/" target="_blank" rel="noopener noreferrer">MongoDB Documentation</a></li>
+                                <li><a href="https://github.com/Ritesh0829/ChatEase" target="_blank" rel="noopener noreferrer">Project Repository</a></li>
+                            </ul>
+                        </div>
+
+                        {/* Developer Contact */}
+                        <div className="doc-section">
+                            <h2>👨‍💻 Developer Contact</h2>
+                            <div className="contact-info">
+                                <div className="developer-card">
+                                    <div className="developer-avatar">RK</div>
+                                    <div className="developer-details">
+                                        <h3>Ritesh Kumar</h3>
+                                        <p>Full-Stack Developer & Software Engineer</p>
+                                        <div className="doc-section">
+                                            <h2>🏗️ System Architecture</h2>
+                                            <div className="architecture-diagram">
+                                                <div className="architecture-code">
+                                                    <pre>{`ChatEase/
+                                {/* Remove misplaced CSS and only show architecture diagram as text */}
         
         .skill-card h4 {
             color: #f57c00;
@@ -331,6 +224,9 @@ export default function Documentation({ onClose }) {
             line-height: 1.6;
         }
         
+                                                </div>
+                                            </div>
+                                        </div>
         .skill-card li:before {
             content: '✓';
             position: absolute;
@@ -363,50 +259,11 @@ export default function Documentation({ onClose }) {
             background: linear-gradient(90deg, #3b82f6 0%, #06b6d4 25%, #10b981 50%, #f59e0b 75%, #ef4444 100%);
         }
         
-        .contact-section h3 {
-            font-size: 28px;
-            margin-bottom: 25px;
-            font-weight: 700;
-            color: #f8fafc;
-            text-align: center;
-            padding-bottom: 20px;
-            border-bottom: 2px solid rgba(255,255,255,0.1);
-            position: relative;
-        }
-        
-        .developer-profile {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 30px;
-            padding: 20px;
-            background: rgba(255,255,255,0.05);
-            border-radius: 15px;
-            backdrop-filter: blur(10px);
-        }
-        
-        .profile-avatar {
-            width: 80px;
-            height: 80px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 32px;
-            font-weight: bold;
-            color: white;
-            margin-right: 20px;
-            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
-        }
-        
-        .profile-info h4 {
-            font-size: 24px;
-            font-weight: 700;
-            color: #f8fafc;
-            margin: 0 0 5px 0;
-        }
-        
+                        <div className="doc-section">
+                            <h2>🏗️ System Architecture</h2>
+                            <div className="architecture-diagram">
+                                <div className="architecture-code">
+                                    <pre>{`ChatEase/
         .profile-info p {
             font-size: 16px;
             color: #94a3b8;
@@ -428,6 +285,9 @@ export default function Documentation({ onClose }) {
             transition: all 0.3s ease;
             text-align: left;
         }
+                                </div>
+                            </div>
+                        </div>
         
         .contact-link:hover {
             transform: translateY(-5px);
@@ -603,35 +463,11 @@ export default function Documentation({ onClose }) {
                     <div class="label">Lines of Code</div>
                 </div>
                 <div class="metric-card">
-                    <div class="number">15+</div>
-                    <div class="label">Technologies Used</div>
-                </div>
-                <div class="metric-card">
-                    <div class="number">8</div>
-                    <div class="label">API Endpoints</div>
-                </div>
-                <div class="metric-card">
-                    <div class="number">100%</div>
-                    <div class="label">Mobile Responsive</div>
-                </div>
-            </div>
-
-            <h3>🏆 Technical Accomplishments</h3>
-            <div class="feature-grid">
-                <div class="feature-item">
-                    <strong>⚡ Real-time Communication</strong>
-                    <p>Implemented streaming AI responses with sub-2 second latency for seamless user experience and natural conversation flow.</p>
-                </div>
-                <div class="feature-item">
-                    <strong>🚀 Scalable Architecture</strong>
-                    <p>Modular MERN stack design supporting horizontal scaling, efficient database queries, and optimized API performance.</p>
-                </div>
-                <div class="feature-item">
-                    <strong>🔒 Security Standards</strong>
-                    <p>Industry-standard authentication with JWT tokens, bcrypt encryption, and comprehensive input validation systems.</p>
-                </div>
-                <div class="feature-item">
-                    <strong>📱 Cross-platform Support</strong>
+                        <div className="doc-section">
+                            <h2>�️ System Architecture</h2>
+                            <div className="architecture-diagram">
+                                <div className="architecture-code">
+                                    <pre>{`ChatEase/
                     <p>Fully responsive design delivering consistent experience across desktop, tablet, and mobile devices with touch optimization.</p>
                 </div>
                 <div class="feature-item">
@@ -653,6 +489,9 @@ export default function Documentation({ onClose }) {
                     <ul>
                         <li>React 19 with Hooks and Context API</li>
                         <li>Responsive CSS3 with Grid and Flexbox</li>
+                                </div>
+                            </div>
+                        </div>
                         <li>Component-based architecture</li>
                         <li>State management patterns</li>
                         <li>Performance optimization</li>

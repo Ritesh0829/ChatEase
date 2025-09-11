@@ -77,6 +77,7 @@ function ChatWindow({ theme, toggleTheme, signOut }) {
     }, [reply]);
 
 
+    // Only open/close dropdown when user icon is clicked
     const handleProfileClick = () => {
         setIsOpen(!isOpen);
     }
@@ -153,12 +154,9 @@ function ChatWindow({ theme, toggleTheme, signOut }) {
                     <span className="app-name">ChatEase</span>
                 </div>
                 <div style={{display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '0.5rem', position: 'relative'}}>
-                    <div className="userIconDiv" onClick={handleProfileClick}>
+                    <div className="userIconDiv" onClick={handleProfileClick} title="Toggle dark/light mode & profile">
                         <span className="userIcon"><i className="fa-solid fa-user"></i></span>
                     </div>
-                    <button className="theme-toggle" style={{position: 'absolute', right: '-4.5rem', top: '50%', transform: 'translateY(-50%)', background: 'none', boxShadow: 'none', fontSize: '1.3rem', padding: '6px 10px'}} onClick={toggleTheme}>
-                        {theme === 'dark' ? '🌞' : '🌙'}
-                    </button>
                 </div>
             </div>
             {
@@ -173,7 +171,13 @@ function ChatWindow({ theme, toggleTheme, signOut }) {
 
             <ScaleLoader color="#fff" loading={loading}>
             </ScaleLoader>
-            
+
+            {/* Move theme toggle to bottom right */}
+            <button className="theme-toggle-bottom" onClick={toggleTheme} title="Toggle dark/light mode"
+                style={{position: 'fixed', right: '2rem', bottom: '2rem', zIndex: 1000, fontSize: '2.2rem', padding: 0, border: 'none', cursor: 'pointer', background: 'none', boxShadow: 'none'}}>
+                {theme === 'dark' ? '🔆' : '🌙'}
+            </button>
+
             <div className="chatInput">
                 <div className="inputBox">
                     {/* Hidden file input */}
