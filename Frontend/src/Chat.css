@@ -1,6 +1,195 @@
+/* Splash Screen Styles */
+.splash-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    animation: splashFadeOut 4s ease-in-out forwards;
+}
+
+.splash-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    animation: splashLogoFlow 4s ease-in-out forwards;
+}
+
+.splash-chat-logo {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #4f9dff, #8f6fff, #35d1ff);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 
+        0 10px 40px rgba(79, 157, 255, 0.4),
+        0 0 60px rgba(143, 111, 255, 0.3);
+    animation: splashLogoMove 4s ease-in-out forwards;
+}
+
+.splash-chat-logo::before {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    background: #1a1a1a;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.splash-logo-text {
+    font-family: 'Arial', sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    background: linear-gradient(135deg, #4f9dff, #8f6fff, #35d1ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    z-index: 2;
+    position: relative;
+    animation: splashTextShrink 4s ease-in-out forwards;
+}
+
+.splash-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    animation: splashTextFadeFlow 4s ease-out forwards;
+}
+
+.splash-subtitle {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    animation: splashTextFadeFlow 4s ease-out 0.5s forwards;
+}
+
+.chat-content.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+@keyframes splashFadeOut {
+    0% { opacity: 1; }
+    60% { opacity: 1; }
+    100% { opacity: 0; visibility: hidden; }
+}
+
+@keyframes splashLogoFlow {
+    0% { transform: scale(1) translate(0, 0); }
+    50% { transform: scale(1) translate(0, 0); }
+    80% { transform: scale(0.8) translate(-35vw, 35vh); }
+    100% { transform: scale(0.3) translate(-35vw, 40vh); opacity: 0; }
+}
+
+/* Mobile responsive splash animations */
+@media (max-width: 768px) {
+    @keyframes splashLogoFlow {
+        0% { transform: scale(1) translate(0, 0); }
+        50% { transform: scale(1) translate(0, 0); }
+        80% { transform: scale(0.8) translate(-30vw, 35vh); }
+        100% { transform: scale(0.3) translate(-30vw, 40vh); opacity: 0; }
+    }
+}
+
+@keyframes splashLogoMove {
+    0% { 
+        transform: scale(1);
+        width: 120px;
+        height: 120px;
+        box-shadow: 0 10px 40px rgba(79, 157, 255, 0.4), 0 0 60px rgba(143, 111, 255, 0.3);
+    }
+    50% { 
+        transform: scale(1.1);
+        box-shadow: 0 15px 60px rgba(79, 157, 255, 0.6), 0 0 80px rgba(143, 111, 255, 0.5);
+    }
+    75% { 
+        transform: scale(1);
+        width: 120px;
+        height: 120px;
+    }
+    90% { 
+        transform: scale(0.4);
+        width: 45px;
+        height: 45px;
+        box-shadow: 0 4px 15px rgba(79, 157, 255, 0.3), 0 0 20px rgba(143, 111, 255, 0.2);
+    }
+    100% { 
+        transform: scale(0.4);
+        width: 45px;
+        height: 45px;
+        opacity: 0;
+    }
+}
+
+@keyframes splashTextShrink {
+    0% { font-size: 48px; opacity: 1; }
+    50% { font-size: 48px; opacity: 1; }
+    75% { font-size: 24px; opacity: 0.5; }
+    100% { font-size: 18px; opacity: 0; }
+}
+
+@keyframes splashTextFadeFlow {
+    0% { opacity: 0; transform: translateY(20px); }
+    25% { opacity: 1; transform: translateY(0); }
+    60% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-20px); }
+}
+
+/* Original Chat Styles */
 .chats {
     max-width: 700px;
-    padding: 8rem;
+    width: 100%;
+    padding: 2rem;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+/* Mobile responsive chats */
+@media (max-width: 768px) {
+    .chats {
+        max-width: 100%;
+        padding: 1rem 0.5rem;
+        width: 100%;
+    }
+    
+    .splash-screen {
+        padding: 1rem;
+    }
+    
+    .splash-chat-logo {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .splash-logo-text {
+        font-size: 32px;
+    }
+    
+    .splash-title {
+        font-size: 24px;
+    }
+    
+    .splash-subtitle {
+        font-size: 14px;
+    }
+}
+
+/* Tablet responsive */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .chats {
+        max-width: 600px;
+        padding: 1.5rem;
+    }
 }
 
 .userDiv {
@@ -9,19 +198,59 @@
     font-size: 0.9rem;
 }
 
-
 .gptDiv {
     text-align: left;
     font-size: 0.9rem;
+    background-color: var(--bg);
+    color: var(--text);
 }
 
 .userMessage {
-    background-color: #323232;
+    background-color: var(--sidebar-bg);
+    color: var(--sidebar-text);
     padding: 10px 20px;
     border-radius: 14px;
-    margin-left: 15rem;
-    max-width: 500px;
+    margin-left: 8rem;
+    max-width: 400px;
     width: fit-content;
+    box-sizing: border-box;
+}
+
+/* Mobile responsive messages */
+@media (max-width: 768px) {
+    .userMessage {
+        margin-left: 2rem;
+        max-width: calc(100vw - 4rem);
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+    
+    .userDiv {
+        font-size: 0.85rem;
+    }
+    
+    .gptDiv {
+        font-size: 0.85rem;
+        padding: 0 0.5rem;
+    }
+    
+    .aiMessage {
+        padding: 0 0.5rem;
+        max-width: calc(100vw - 1rem);
+    }
+    
+    .attachmentIndicator {
+        font-size: 0.75rem;
+    }
+}
+
+/* Tablet responsive messages */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .userMessage {
+        margin-left: 6rem;
+        max-width: 350px;
+        padding: 9px 18px;
+    }
 }
 
 .hljs {
@@ -30,19 +259,73 @@
 
 pre {
     white-space: pre-wrap;
+}
+
+.attachmentIndicator {
+    color: #339cff;
+    font-style: italic;
+    font-size: 0.8rem;
+    display: block;
+    margin: 4px 0;
+}
+
+.userMessage .attachmentIndicator {
+    color: #87ceeb;
+}
+
+/* Message containers with timestamps */
+.userMessage, .aiMessage {
+    position: relative;
+}
+
+.messageContent {
+    margin-bottom: 4px;
+}
+
+.timestamp {
+    font-size: 0.4rem;
+    color: rgba(255, 255, 255, 0.4);
+    margin-top: 2px;
+    text-align: right;
+    opacity: 0.6;
+    position: absolute;
+    bottom: 2px;
+    right: 8px;
+    
+    padding: 1px 4px;
+    border-radius: 2px;
+    backdrop-filter: blur(2px);
+}
+
+/* Mobile responsive timestamp */
+@media (max-width: 768px) {
+    .timestamp {
+        font-size: 0.35rem;
+        bottom: 1px;
+        right: 6px;
+        padding: 0.5px 3px;
+    }
+}
+
 .userMessage {
-    background-color: var(--sidebar-bg);
-    color: var(--sidebar-text);
-    padding: 10px 20px;
-    border-radius: 14px;
-    margin-left: 15rem;
-    max-width: 500px;
-    width: fit-content;
+    position: relative;
+    padding-bottom: 16px;
 }
-.gptDiv {
-    text-align: left;
-    font-size: 0.9rem;
-    background-color: var(--bg);
-    color: var(--text);
+
+/* Mobile responsive user message */
+@media (max-width: 768px) {
+    .userMessage {
+        padding-bottom: 14px;
+    }
 }
+
+.typing-indicator {
+    color: #4f9dff !important;
+    font-style: italic;
+    animation: pulse-text 1.5s infinite;
+}
+
+@keyframes pulse-text {
+    0%, 100% { opacity: 0.7; }
+    50% { opacity: 1; }
 }
