@@ -119,7 +119,7 @@ export default function UnifiedAuth({ onSignIn }) {
         <div className="auth-card">
           <div className="auth-header">
             <div className="logo">
-              <h1>ChatEase</h1>
+              <h1>ChatEase AI</h1>
               <span className="logo-icon">🤖</span>
             </div>
             <p className="welcome-text">

@@ -70,7 +70,7 @@ function Chat() {
                         <div className="splash-chat-logo">
                             <span className="splash-logo-text">CE</span>
                         </div>
-                        <div className="splash-title">ChatEase</div>
+                        <div className="splash-title">ChatEase AI</div>
                         <div className="splash-subtitle">AI-Powered Conversations</div>
                     </div>
                 </div>

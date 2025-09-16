@@ -151,7 +151,7 @@ function ChatWindow({ theme, toggleTheme, signOut }) {
                         <span></span>
                         <span></span>
                     </button>
-                    <span className="app-name">ChatEase</span>
+                    <span className="app-name">ChatEase-AI</span>
                 </div>
                 <div style={{display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '0.5rem', position: 'relative'}}>
                     <div className="userIconDiv" onClick={handleProfileClick} title="Toggle dark/light mode & profile">
@@ -237,7 +237,7 @@ function ChatWindow({ theme, toggleTheme, signOut }) {
                 )}
                 
                 <p className="chat-disclaimer info">
-                    ChatEase can make mistakes. Check important info. See Cookie Preferences.
+                    ChatEase AI can make mistakes. Check important info. See Cookie Preferences.
                 </p>
             </div>
         </div>
